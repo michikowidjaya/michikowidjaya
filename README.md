@@ -7,6 +7,7 @@ I enjoy building simple and practical AI projects and learning how AI can be app
 ---
 
 ### 🌐💌 Let's Connect!
+[![Instagram](https://img.shields.io/badge/Instagram-FFB7C5?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/michikowidjaya/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-FFB7C5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michikowidjaya/)
 [![Email](https://img.shields.io/badge/Email-FFB7C5?style=flat-square&logo=gmail&logoColor=white)](mailto:michiko.widjaya3@gmail.com)
 
