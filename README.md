@@ -1,16 +1,32 @@
-## Hi there 👋
+### Hi, I'm Khairah Michiko Dyah Widjaya 👋
 
-<!--
-**michikowidjaya/michikowidjaya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an AI Engineering undergraduate student at Institut Teknologi Sepuluh Nopember with a strong interest in artificial intelligence, machine learning, and data analysis. 
 
-Here are some ideas to get you started:
+I enjoy building simple and practical AI projects and learning how AI can be applied to solve real-world problems. I am interested in working on real-world projects, collaborating in teams, sharing ideas, and continuously exploring new fields and technologies to grow my skills 🌱🌸 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌐💌 Let's Connect!
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-FFB7C5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michikowidjaya/)
+[![Email](https://img.shields.io/badge/Email-FFB7C5?style=flat-square&logo=gmail&logoColor=white)](mailto:michiko.widjaya3@gmail.com)
+
+### 💻 Tech Stack:
+
+![Python](https://img.shields.io/badge/Python-FFB7C5?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FFB7C5?style=flat-square&logo=TensorFlow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-FFB7C5?style=flat-square&logo=PyTorch&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-FFB7C5?style=flat-square&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-FFB7C5?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-FFB7C5?style=flat-square&logo=numpy&logoColor=white)
+![Git](https://img.shields.io/badge/Git-FFB7C5?style=flat-square&logo=git&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FFB7C5?style=flat-square&logo=amazon-aws&logoColor=white)
+
+### ☁️ My Stats:
+
+<p align="left">
+
+<img src="https://github-readme-stats.vercel.app/api?username=michikowidjaya&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=michikowidjaya&layout=compact&theme=tokyonight" alt="Top Languages" />
+
+</p>
